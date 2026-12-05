@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 上海如静知华信息科技有限公司 https://www.zhuatech.cn/ -->
+<ruleset name="知华 Java 代码检查"
+         xmlns="http://pmd.sourceforge.net/ruleset/2.0.0">
+    <description>覆盖 P3C 中可用通用 PMD 规则检查的异常处理、命名及实现约束；不等于全量 P3C 检查。</description>
+    <rule ref="category/java/bestpractices.xml/UnusedLocalVariable"/>
+    <rule ref="category/java/bestpractices.xml/UnusedPrivateMethod"/>
+    <rule ref="category/java/codestyle.xml/ClassNamingConventions"/>
+    <rule ref="category/java/codestyle.xml/MethodNamingConventions"/>
+    <rule ref="category/java/errorprone.xml/EmptyCatchBlock"/>
+    <rule ref="category/java/errorprone.xml/ReturnFromFinallyBlock"/>
+    <rule ref="category/java/errorprone.xml/AvoidBranchingStatementAsLastInLoop"/>
+</ruleset>
